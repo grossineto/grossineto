@@ -1,16 +1,68 @@
-## Hi there 👋
+# José Grossi
 
-<!--
-**grossineto/grossineto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology Executive with 20+ years of experience leading digital transformation, engineering organizations, and complex technology initiatives across agencies, startups, and enterprise environments.
 
-Here are some ideas to get you started:
+Strong focus on aligning technology strategy with business objectives, driving operational efficiency, and building scalable systems and high-performance teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Professional Summary
+
+* Leadership of multidisciplinary teams across engineering, data, QA, and product
+* Definition and execution of technology strategy aligned with business growth
+* Experience in software architecture, cloud environments (AWS), and systems integration
+* Proven track record in organizational restructuring, cost optimization, and scalability
+* Background in M&A processes and post-merger technology integration
+
+---
+
+## Core Areas of Expertise
+
+* Engineering Leadership
+* Software Architecture and System Design
+* Cloud and Infrastructure (AWS)
+* Digital Transformation
+* Data and Martech Ecosystems
+* Technology Governance and Operations
+* Agile Methodologies and Team Development
+
+---
+
+## Experience Highlights
+
+* Former CTO and Head/Director of Technology and Engineering
+* Leadership of teams with up to 50+ professionals
+* Delivery of large-scale projects for companies such as SAP, Nestlé, GM, Microsoft, and Whirlpool
+* Experience across different business models, including consulting, agencies, and startups
+* Responsibility for end-to-end technology operations, from strategy to execution
+
+---
+
+## Technical Perspective
+
+Technology decisions should be driven by context, balancing scalability, performance, cost, and time-to-market.
+
+Key principles:
+
+* Clear understanding of trade-offs in architectural decisions
+* Focus on simplicity and sustainability over unnecessary complexity
+* Alignment between engineering, product, and business priorities
+* Empowerment of teams with well-defined structures and processes
+
+---
+
+## GitHub Purpose
+
+This profile is intended to reflect how I approach technology from a leadership perspective, including:
+
+* Architectural thinking
+* System design considerations
+* Engineering organization principles
+* Decision-making criteria in complex environments
+
+---
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/josegrossi
+Email: jgrossineto@gmail.com
